@@ -1,3 +1,8 @@
+# 0.3.8
+- request and store the `screenIdSecret` the sender service now requires on `/bc/bind` and pairing requests (fixes `HTTP 403: Invalid or missing screen id secret.`)
+- automatically replace pre-secret or refused screen IDs without a manual reset
+- route music app DIAL launches with `topic=music` to the music screen
+
 # 0.3.7
 - code cleanup, no change in behaviour
 
